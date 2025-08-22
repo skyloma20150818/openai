@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.skyloma20150818.openai
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
